@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@theme {
+
+    --font-display: 'Montserrat', Georgia, serif;
+    --font-prose: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+
+    /* Colors */
+    --color-theme-1: #f8b400;
+    --color-theme-2: #faf5e4;
+    --color-theme-3: #004445;
+    --color-surface: #f8fafc;
+
+}
+
+
+@layer base {
+    p, a {
+        font-family: var(--font-prose);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-display);
+    }
+}
