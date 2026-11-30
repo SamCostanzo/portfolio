@@ -9,10 +9,11 @@
     --font-prose: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
 
     /* Colors */
-    --color-theme-1: #f8b400;
-    --color-theme-2: #faf5e4;
-    --color-theme-3: #004445;
+    --color-theme-1: #000;
+    --color-theme-2: #9F9FA9;
+    --color-theme-3: ##09090B;
     --color-surface: #f8fafc;
+    --color-light-text: oklch(72.3% 0.014 214.4);
 
 }
 
